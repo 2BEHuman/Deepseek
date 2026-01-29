@@ -1,0 +1,2 @@
+# Deepseek
+Deepseek literacy version 
